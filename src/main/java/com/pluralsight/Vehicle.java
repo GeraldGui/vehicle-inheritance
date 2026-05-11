@@ -57,18 +57,18 @@ public class Vehicle {
     }
 
     public void startEngine() {
-
+        System.out.println("Starting engine.");
     }
 
     public void stopEngine() {
-
+        System.out.println("Shutting engine.");
     }
 
     public void accelerate() {
-
+        System.out.println("Speeding up.");
     }
 
     public void brake() {
-
+        System.out.println("Pressing break.");
     }
 }
